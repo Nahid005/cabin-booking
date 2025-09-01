@@ -1,6 +1,8 @@
+import Spinner from "./_components/Spinner";
+
 function loading() {
     return (
-        <p>Loading...</p>
+        <Spinner />
     )
 }
 
